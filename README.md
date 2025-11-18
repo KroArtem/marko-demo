@@ -3,8 +3,6 @@
 # Installation
 
 ```
-npm init marko -- --template basic
-cd marko-app
 npm install
 npm run dev
 ```
