@@ -1,0 +1,15 @@
+before-command: |
+  #!/bin/bash
+  set -e
+
+  npm install
+service-previews:
+  - id: dev-server
+    title: Dev Server
+    description: Starts the Marko development server with HMR
+    command: |
+      #!/bin/bash
+      set -e
+
+      npx marko-run --host 0.0.0.0 --port 3000
+    preview-port: 3000
