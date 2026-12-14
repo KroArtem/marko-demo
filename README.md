@@ -2,6 +2,8 @@
 
 # Installation
 
+Requires Node.js `>=22.12.0`.
+
 ```
 npm install
 npm run dev
